@@ -1,1 +1,1 @@
-flask
+FROM redis:8-alpine
