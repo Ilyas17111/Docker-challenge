@@ -7,3 +7,7 @@ services:
       - redis
   redis:
     build: ./docker-redis
+    volumes:
+      - redis-data:/data
+volumes:
+  redis-data:
